@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*
+!data/.gitkeep
+outputs/
+reports/
+*.mp4
+*.avi
+runs/
+*.pt
+!configs/

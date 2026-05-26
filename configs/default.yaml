@@ -1,0 +1,22 @@
+# Video analytics demo configuration
+
+model: yolov8n.pt
+confidence: 0.35
+iou: 0.45
+
+# COCO class IDs: 2=car, 3=motorcycle, 5=bus, 7=truck, 0=person
+detect_classes: [0, 2, 3, 5, 7]
+
+health:
+  blur_threshold: 80.0      # Laplacian variance; lower = blurrier
+  brightness_min: 25
+  brightness_max: 230
+  obstruction_dark_ratio: 0.85
+
+occupancy:
+  # Normalized polygon ROI [x,y] in 0-1 frame coordinates (example: bottom parking band)
+  roi_polygon:
+    - [0.1, 0.55]
+    - [0.9, 0.55]
+    - [0.9, 0.95]
+    - [0.1, 0.95]
